@@ -1,0 +1,3 @@
+system_internal_prop(key2_face_sense_prop)
+get_prop(system_server, key2_face_sense_prop)
+get_prop(system_app, key2_face_sense_prop)
